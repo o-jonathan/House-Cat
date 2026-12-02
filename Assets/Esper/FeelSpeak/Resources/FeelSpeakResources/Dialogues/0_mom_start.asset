@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6933279a06f8dd44e8b877f677e096ef, type: 3}
+  m_Name: 0_mom_start
+  m_EditorClassIdentifier: 
+  id: 0
+  graphName: mom_start
+  startingNodeId: 1
+  dialogueNodes:
+  - graphId: 0
+    id: 1
+    position: {x: 325, y: 17}
+    inputConnections: []
+    outputConnections:
+    - graphId: 0
+      outputNodeId: 1
+      inputNodeId: 2
+      outputPortIndex: 0
+      inputPortIndex: 0
+    character: {fileID: 0}
+    emotion: {fileID: 0}
+    suppressEmotionAnimation: 0
+    suppressEmotionSound: 0
+    automaticNextOnComplete: 0
+    automaticNextDelay: 0
+    dialogue: '*BZZT*'
+    voiceLine: {fileID: 0}
+  - graphId: 0
+    id: 2
+    position: {x: 427, y: 50}
+    inputConnections:
+    - graphId: 0
+      outputNodeId: 1
+      inputNodeId: 2
+      outputPortIndex: 0
+      inputPortIndex: 0
+    outputConnections:
+    - graphId: 0
+      outputNodeId: 2
+      inputNodeId: 3
+      outputPortIndex: 0
+      inputPortIndex: 0
+    character: {fileID: 11400000, guid: 8ec786086422ed34b979e2f84a5f17b7, type: 2}
+    emotion: {fileID: 0}
+    suppressEmotionAnimation: 0
+    suppressEmotionSound: 0
+    automaticNextOnComplete: 0
+    automaticNextDelay: 0
+    dialogue: "Al\xF4?"
+    voiceLine: {fileID: 0}
+  - graphId: 0
+    id: 3
+    position: {x: 566, y: 198}
+    inputConnections:
+    - graphId: 0
+      outputNodeId: 2
+      inputNodeId: 3
+      outputPortIndex: 0
+      inputPortIndex: 0
+    outputConnections:
+    - graphId: 0
+      outputNodeId: 3
+      inputNodeId: 0
+      outputPortIndex: 0
+      inputPortIndex: 0
+    character: {fileID: 11400000, guid: c298544d85d64ee479c196b64513651b, type: 2}
+    emotion: {fileID: 0}
+    suppressEmotionAnimation: 0
+    suppressEmotionSound: 0
+    automaticNextOnComplete: 0
+    automaticNextDelay: 0
+    dialogue: "Filhinho, oi.\nVoc\xEA j\xE1 chegou em casa? N\xE3o esquece de fazer
+      suas tarefas antes de brincar!"
+    voiceLine: {fileID: 0}
+  - graphId: 0
+    id: 0
+    position: {x: 698, y: 49}
+    inputConnections:
+    - graphId: 0
+      outputNodeId: 3
+      inputNodeId: 0
+      outputPortIndex: 0
+      inputPortIndex: 0
+    outputConnections:
+    - graphId: 0
+      outputNodeId: 0
+      inputNodeId: 4
+      outputPortIndex: 0
+      inputPortIndex: 0
+    character: {fileID: 11400000, guid: 8ec786086422ed34b979e2f84a5f17b7, type: 2}
+    emotion: {fileID: 0}
+    suppressEmotionAnimation: 0
+    suppressEmotionSound: 0
+    automaticNextOnComplete: 0
+    automaticNextDelay: 0
+    dialogue: "T\xE1 bom mam\xE3e."
+    voiceLine: {fileID: 0}
+  - graphId: 0
+    id: 4
+    position: {x: 837, y: -73}
+    inputConnections:
+    - graphId: 0
+      outputNodeId: 0
+      inputNodeId: 4
+      outputPortIndex: 0
+      inputPortIndex: 0
+    outputConnections: []
+    character: {fileID: 0}
+    emotion: {fileID: 0}
+    suppressEmotionAnimation: 0
+    suppressEmotionSound: 0
+    automaticNextOnComplete: 0
+    automaticNextDelay: 0
+    dialogue: "Tenho 3 tarefas s\xF3, vai ser f\xE1cil."
+    voiceLine: {fileID: 0}
+  choiceNodes: []
+  delayNodes: []
+  soundNodes: []
+  connections:
+  - graphId: 0
+    outputNodeId: 1
+    inputNodeId: 2
+    outputPortIndex: 0
+    inputPortIndex: 0
+  - graphId: 0
+    outputNodeId: 2
+    inputNodeId: 3
+    outputPortIndex: 0
+    inputPortIndex: 0
+  - graphId: 0
+    outputNodeId: 3
+    inputNodeId: 0
+    outputPortIndex: 0
+    inputPortIndex: 0
+  - graphId: 0
+    outputNodeId: 0
+    inputNodeId: 4
+    outputPortIndex: 0
+    inputPortIndex: 0
+  callOnceOnDialogueStarted:
+    m_PersistentCalls:
+      m_Calls: []
+  callOnceOnDialogueEnded:
+    m_PersistentCalls:
+      m_Calls: []
